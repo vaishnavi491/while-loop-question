@@ -1,0 +1,24 @@
+# Given a digit d (0 to 9), find the sum of the first 50 positive integers (integers > 0) that end with digit d. A number ends with digit d if its last digit is d.
+
+class Solution {
+    public:
+    int whileLoop(int d) {
+        int sum = 0;
+        int count = 0;
+        int num;
+
+        if(d == 0)
+            num = 10;
+        else
+            num = d;
+
+        while(count < 50) {
+            sum = sum + num;
+            num = num + 10;
+            count++;
+        }
+
+        return sum;
+    
+    }
+};
